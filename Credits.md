@@ -1,4 +1,4 @@
-##Credits
+## Credits
 A special thanks to all the libraries and projects out there that I used in Trigger's Notpad.
 
 * Text Editor powered by [AvalonEdit](http://avalonedit.net/). Without AvalonEdit, Trigger's Notepad would not have been possible.
