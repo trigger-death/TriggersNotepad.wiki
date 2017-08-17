@@ -1,5 +1,5 @@
 ## Credits
-A special thanks to all the libraries and projects out there that I used in Trigger's Notpad.
+A special thanks to all the libraries and projects out there that were used in Trigger's Notpad.
 
 * Text Editor powered by [AvalonEdit](http://avalonedit.net/). Without AvalonEdit, Trigger's Notepad would not have been possible.
 * Spell check powered by [As You Type Spell Checker](https://github.com/martinkirsche/AsYouTypeSpellChecker).
